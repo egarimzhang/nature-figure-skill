@@ -1,10 +1,10 @@
 # Figure QA contract
 
 Use the selected backend exclusively for plotting and visual QA. Inspect the exported
-TIFF at final dimensions, not only a successful script exit. Inspect SVG/PDF only when
-requested; a temporary in-memory display may help visual QA but is not a delivered PNG.
-These personal defaults are not
-a statement of universal journal compliance; verify a specified submission's official guide.
+TIFF and PNG at their shared final dimensions, not only a successful script exit.
+Inspect SVG/PDF only when requested; the 300 dpi PNG is the delivered preview.
+These personal defaults are not a statement of universal journal compliance; verify
+a specified submission's official guide.
 
 ## Observable checks
 
@@ -57,12 +57,14 @@ Preserve scientific image aspect and channels; global adjustments must be disclo
 
 ## Export bundle
 
-By default, deliver organized plotting data, a reproducible standalone source script
-and a fixed-size TIFF at 600 dpi. Preserve raw observations as well as processed
-plotting values, units and uncertainty definitions; do not change data for appearance.
+By default, deliver organized plotting data, a reproducible standalone source script,
+a fixed-size TIFF at 600 dpi and a same-canvas PNG preview at 300 dpi. Preserve raw
+observations as well as processed plotting values, units and uncertainty definitions;
+do not change data for appearance.
 Keep SVG generation in the source as an opt-in path. Generate and inspect editable SVG
-text/native gradients only when requested. PDF and PNG are not default deliverables;
-produce them only for an explicit user or journal requirement. Raster maps may remain
-embedded raster objects; identify them and retain source matrices. Verify TIFF pixel
-dimensions, resolution metadata, visual legibility and clipping. Reopen the actual TIFF
-for final QA. Do not save a separate PNG solely to fulfill a preview requirement.
+text/native gradients only when requested. PDF is not a default deliverable;
+produce it only for an explicit user or journal requirement. Raster maps may remain
+embedded raster objects; identify them and retain source matrices. Verify TIFF and PNG
+pixel dimensions against the shared canvas and each dpi, resolution metadata, visual
+legibility and clipping. Reopen both delivered rasters for final QA, checking that their
+physical size and layout match.

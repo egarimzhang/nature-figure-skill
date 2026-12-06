@@ -142,7 +142,8 @@ Do not cover observations/errors/peaks. Reserve top space for panel letters and 
 
 Draw directly at final physical size. Do not independently scale panel exports while
 assembling a composite. Keep canvas bounds (no automatic tight crop that shifts origins).
-Export the TIFF at 600 dpi by default and inspect that file at final size. Retain
+Export the TIFF at 600 dpi and a PNG preview at 300 dpi from the same final canvas,
+without changing layout or crop; inspect both at final size. Retain
 the SVG exporter in the standalone source, but run it only on request; its output
 must have native gradients and editable text. If PDF is explicitly requested, its
 gradients may contain vector strips. Disclose intentional raster maps and retain

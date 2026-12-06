@@ -32,7 +32,7 @@ all of the following:
 
 - plotting scripts;
 - mock/simulated data examples that include plotting;
-- TIFF exports and any explicitly requested SVG/PDF/PNG files;
+- default TIFF and PNG exports and any explicitly requested SVG/PDF files;
 - visual QA renders and final layout checks.
 
 Do not generate a substitute preview or export with the non-selected backend. For
@@ -67,7 +67,7 @@ libraries, open graphics devices, save image/vector files, or decide visual layo
 - Layout: `subplot_mosaic`, `GridSpec`
 - Tables/model output: `pandas`, `numpy`, `statsmodels`
 - Images: `matplotlib.imshow`, `skimage`, `tifffile` when needed
-- Export: `fig.savefig(... .svg/.pdf/.tiff)`, `svg.fonttype='none'`,
+- Export: `fig.savefig(... .tiff/.png)`, optional SVG/PDF, `svg.fonttype='none'`,
   `pdf.fonttype=42`
 
 ## Mixed workflow rule
@@ -89,7 +89,7 @@ Use direct language:
 ```text
 For this figure I recommend R because the main burden is ComplexHeatmap-style
 omics annotation and patchwork assembly. I will still keep the default TIFF,
-organized data and reproducible source deliverables.
+PNG preview, organized data and reproducible source deliverables.
 ```
 
 ```text

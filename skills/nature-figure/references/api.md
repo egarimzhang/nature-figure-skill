@@ -50,6 +50,7 @@ add_panel_label(ax,'a')
 # Export the organized plotting data alongside this standalone script.
 fig.savefig('figure.tiff',dpi=600,bbox_inches=None,
             pil_kwargs={'compression':'tiff_lzw'})
+fig.savefig('figure.png',dpi=300,bbox_inches=None)
 export_svg=False  # enable on explicit request
 if export_svg:
     save_editable_svg(fig,'figure.svg')
@@ -86,7 +87,7 @@ if export_svg:
 - `sequential_cmap(family='primary1')`, `diverging_cmap(scheme=...)`: numeric scales.
 - `save_editable_svg(fig, filename)`: optional on-request export after final layout;
   replace clipped gradient strips by editable native SVG gradients. Fixed canvas required.
-  Ordinary savefig handles TIFF and any explicitly requested PDF/PNG.
+  Ordinary savefig handles the default TIFF/PNG pair and any explicitly requested PDF.
 
 ## Stacked uncertainty
 
