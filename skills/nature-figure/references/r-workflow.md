@@ -49,11 +49,12 @@ compute cumulative sums per replicate before SD/SEM. State error definitions/n.
 Use parenthesized units and italic physical symbols with Arial glyphs. Preserve 6 pt axis
 titles first; keep them on one line when they fit, then move, shorten tick numbers with a multiplier, or wrap before reducing size.
 Keep titles inside the decorated panel and plot frames aligned. Export TIFF at
-exact canvas size and 600 dpi by default, with organized plotting data and
-reproducible R source. Keep SVG export available but disabled until requested;
+exact canvas size and 600 dpi plus a same-canvas PNG preview at 300 dpi by default,
+with organized plotting data and reproducible R source. Keep SVG export available but
+disabled until requested;
 then retain editable text and native gradients when the selected R implementation
-supports them, or disclose rasterized fills. Export PDF/PNG only when explicitly
-requested. Reopen the TIFF using R-side tooling and check final-size legibility,
+supports them, or disclose rasterized fills. Export PDF only when explicitly
+requested. Reopen the TIFF and PNG using R-side tooling and check final-size legibility,
 clipping, alignment and font fidelity.
 
 The Python helpers/preview are executed tests for Python only; do not claim they validate

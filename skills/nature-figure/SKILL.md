@@ -85,11 +85,13 @@ in prose, legends or code comments. Link user-facing deliverables normally; disc
 private sources only when the user asks for that audit trail.
 
 Validate with [qa-contract.md](references/qa-contract.md) before delivery. Inspect the
-final TIFF at its physical dimensions for text collisions, clipping, colour distinction,
-frame/label alignment and readable error bars. By default, deliver the organized
-plotting data, a 600 dpi TIFF and reproducible standalone source for each figure.
+final TIFF and PNG at their shared physical dimensions for text collisions, clipping,
+colour distinction, frame/label alignment and readable error bars. By default, deliver
+the organized plotting data, a 600 dpi TIFF, a 300 dpi PNG preview and reproducible
+standalone source for each figure. Export both rasters from the same final canvas
+without changing layout or crop between saves.
 Keep SVG export available in the source but disabled unless requested; then generate
-and QA the editable SVG from that source. Do not export PDF or PNG by default.
+and QA the editable SVG from that source. Do not export PDF by default.
 Explicit user or journal requirements override these delivery defaults. Keep a
 stable canvas and physical sizes.
 

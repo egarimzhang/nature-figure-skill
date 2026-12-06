@@ -53,7 +53,7 @@
 ### ① 独立图集导出：三张图就是三张图
 
 新增规则：要求画多张独立图时，**禁止静默拼成一张大拼图**；每张图默认交付
-整理后的绘图数据、600 dpi TIFF 和可复现源码，SVG 按需生成，并共享字体、轴措辞、颜色语义与统计精度
+整理后的绘图数据、600 dpi TIFF、300 dpi PNG 预览和可复现源码，SVG 按需生成，并共享字体、轴措辞、颜色语义与统计精度
 （[`SKILL.md`](skills/nature-figure/SKILL.md)、[`references/common-patterns.md`](skills/nature-figure/references/common-patterns.md) Pattern 2b）。
 
 ```python
@@ -61,6 +61,7 @@ def save_pub_set(fig, out_dir, stem, export_svg=False):
     out_dir.mkdir(exist_ok=True)
     fig.savefig(out_dir / f'{stem}.tiff', dpi=600, bbox_inches=None,
                 pil_kwargs={'compression': 'tiff_lzw'})
+    fig.savefig(out_dir / f'{stem}.png', dpi=300, bbox_inches=None)
     if export_svg:
         save_editable_svg(fig, out_dir / f'{stem}.svg')
     plt.close(fig)
@@ -117,7 +118,7 @@ PALETTE_BLUE_ROSE = {         # 一致性/偏差双族图：冷色=一致，玫�
 - **图表契约**：先写一句话核心结论、证据链、面板角色与导出契约，再动代码。
 - **单后端工作流**：默认 Python，明确指定时使用 R；同一后端贯穿绘制、导出与 QA，缺依赖即停。
 - **隐私规则**：私有路径、文件名、模板来源不进入图、图注与稿件文本。
-- **Python / R 双后端快速上手与导出规范**：默认交付 600 dpi TIFF、整理数据和源码；
+- **Python / R 双后端快速上手与导出规范**：默认交付 600 dpi TIFF、300 dpi PNG 预览、整理数据和源码；
   可编辑 SVG（`svg.fonttype="none"`）按需导出。
 
 完整上游工作流见 [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills)。
@@ -153,6 +154,7 @@ PALETTE_BLUE_ROSE = {         # 一致性/偏差双族图：冷色=一致，玫�
 
 ```text
 figure-01.tiff       ← 默认图像产物，600 dpi
+figure-01.png        ← 预览图，300 dpi
 figure-01.py         ← 可复现绘图源码（明确选 R 时为 .R）
 figure-01-data.csv   ← 整理后的绘图数据（多表时可分文件）
 figure-01.svg        ← 仅在明确需要可编辑矢量图时导出
@@ -171,7 +173,7 @@ figure-01.svg        ← 仅在明确需要可编辑矢量图时导出
 | 修图返修 | “审稿人说图例挡住数据了，重排 Figure 2 布局。” |
 | 组图统一 | “Figure 1–4 的字体、轴措辞和统计格式统一一遍。” |
 
-标准工作顺序：图表契约 → 确定后端（默认 Python）→ 绘制 → TIFF 布局与 QA → 独立导出 → 交付清单。
+标准工作顺序：图表契约 → 确定后端（默认 Python）→ 绘制 → TIFF 与 PNG 布局及 QA → 独立导出 → 交付清单。
 
 ## 📚 快照还包含什么
 

@@ -23,7 +23,8 @@ Compatibility entry point for the current six-colour palette test: `python scrip
 See [API](references/api.md), [tutorial](references/tutorials.md), [QA](references/qa-contract.md)
 and [R workflow](references/r-workflow.md). Backend selection persists within a conversation;
 no cross-language drawing fallback. New figures default to organized plotting data,
-600 dpi TIFF and standalone source; SVG can be generated from the source on request.
+600 dpi TIFF, 300 dpi PNG preview and standalone source; SVG can be generated from the
+source on request.
 Final scripts embed needed helpers and expose parameters.
 
 Historical galleries and figures4papers assets are retained as layout/data-pattern examples,
@@ -34,7 +35,7 @@ not active colour/font/size defaults. Origin: [figures4papers](https://github.co
 The images below are historical simulated mockups; their old typography/colours are not active defaults:
 restrained semantic palettes, lowercase panel labels, and asymmetric multi-panel
 information architecture. They are PNG previews for README display; new figures
-default to TIFF, organized data and source, with SVG available on request.
+default to TIFF, PNG preview, organized data and source, with SVG available on request.
 
 | Figure | Preview | What the skill demonstrates |
 |--------|---------|-----------------------------|
